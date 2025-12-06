@@ -1,0 +1,96 @@
+
+0: contract VotsEngine 0xBdAc4C73AdFF22977cA7C8E71D0cb49566147C41
+
+## Setting up 1 EVM.
+==========================
+Simulated On-chain Traces:
+
+  [3586102] → new CreateElection@0x31bc6680d0918C361F6c2efd5a105D858f414799
+    ├─ emit OwnershipTransferred(previousOwner: 0x0000000000000000000000000000000000000000, newOwner: 0x688ce0CCf27a0D0B2b578199ACf3125a1F31f1c0)
+    └─ ← [Return] 17792 bytes of code
+
+  [2303694] → new VotsElectionNft@0x2482E5690D3AF17986a8D17fD847ff444Baa6Ce9
+    ├─ emit OwnershipTransferred(previousOwner: 0x0000000000000000000000000000000000000000, newOwner: 0x688ce0CCf27a0D0B2b578199ACf3125a1F31f1c0)
+    └─ ← [Return] 11163 bytes of code
+
+  [2591461] → new VotsEngine@0xBdAc4C73AdFF22977cA7C8E71D0cb49566147C41
+    ├─ emit OwnershipTransferred(previousOwner: 0x0000000000000000000000000000000000000000, newOwner: 0x688ce0CCf27a0D0B2b578199ACf3125a1F31f1c0)
+    └─ ← [Return] 12823 bytes of code
+
+  [1542915] → new VotsEngineFunctionClient@0x7fAF6E1382A5DF126548738cC4BAD1aC77C33362
+    └─ ← [Return] 7704 bytes of code
+
+  [26279] VotsEngine::setFunctionClient(VotsEngineFunctionClient: [0x7fAF6E1382A5DF126548738cC4BAD1aC77C33362])
+    ├─ emit FunctionClientUpdated(oldClient: 0x0000000000000000000000000000000000000000, newClient: VotsEngineFunctionClient: [0x7fAF6E1382A5DF126548738cC4BAD1aC77C33362])
+    └─ ← [Return]
+
+  [7036] CreateElection::transferOwnership(VotsEngine: [0xBdAc4C73AdFF22977cA7C8E71D0cb49566147C41])
+    ├─ emit OwnershipTransferred(previousOwner: 0x688ce0CCf27a0D0B2b578199ACf3125a1F31f1c0, newOwner: VotsEngine: [0xBdAc4C73AdFF22977cA7C8E71D0cb49566147C41])
+    └─ ← [Return]
+
+  [7474] VotsElectionNft::transferOwnership(VotsEngine: [0xBdAc4C73AdFF22977cA7C8E71D0cb49566147C41])
+    ├─ emit OwnershipTransferred(previousOwner: 0x688ce0CCf27a0D0B2b578199ACf3125a1F31f1c0, newOwner: VotsEngine: [0xBdAc4C73AdFF22977cA7C8E71D0cb49566147C41])
+    └─ ← [Stop]
+
+
+==========================
+
+Chain 11155111
+
+Estimated gas price: 0.00391987 gwei
+
+Estimated total gas used for script: 14505467
+
+Estimated amount required: 0.00005685954492929 ETH
+
+==========================
+
+##### sepolia
+✅  [Success] Hash: 0x45678cdbfe6d080a46d4150230a07c625018edd7ce0aa1d1d1e7524ddf9793bc
+Contract Address: 0xBdAc4C73AdFF22977cA7C8E71D0cb49566147C41
+Block: 8847346
+Paid: 0.000006807683943934 ETH (2853889 gas * 0.002385406 gwei)
+
+
+##### sepolia
+✅  [Success] Hash: 0xc5b63ef6f37b9c0df7d9f01c27a686e266fc511bd585fc4674b2c615174c7d14
+Contract Address: 0x7fAF6E1382A5DF126548738cC4BAD1aC77C33362
+Block: 8847346
+Paid: 0.00000410601127483 ETH (1721305 gas * 0.002385406 gwei)
+
+
+##### sepolia
+✅  [Success] Hash: 0xdcae3ab0f82ce93edf6bc5b2599f2182383ec040adaf6547ab5468ce5163f7a4
+Contract Address: 0x2482E5690D3AF17986a8D17fD847ff444Baa6Ce9
+Block: 8847346
+Paid: 0.000006082126927944 ETH (2549724 gas * 0.002385406 gwei)
+
+
+##### sepolia
+✅  [Success] Hash: 0x47b5883cb00b3e7a07da07c81024d2560a5184071414d3d42c9903ec0b25b1f9
+Block: 8847346
+Paid: 0.000000113810105666 ETH (47711 gas * 0.002385406 gwei)
+
+
+##### sepolia
+✅  [Success] Hash: 0xcba78b501e13bae4252ef702e10e995fb15566a3a927de6e5dc0136c0fd5dd17
+Block: 8847346
+Paid: 0.000000068952545836 ETH (28906 gas * 0.002385406 gwei)
+
+
+##### sepolia
+✅  [Success] Hash: 0x520ad73d5987a4f8ff3ab6d62fe6e8e7cfe7c9a5fce39d5d6f82e38db3211d78
+Block: 8847346
+Paid: 0.000000067907738008 ETH (28468 gas * 0.002385406 gwei)
+
+
+##### sepolia
+✅  [Success] Hash: 0x709d230c5d76365feb83a4d898ec9c30b1e7cef2a057bf997372b1a3a7671f2b
+Contract Address: 0x31bc6680d0918C361F6c2efd5a105D858f414799
+Block: 8847346
+Paid: 0.000009350023419268 ETH (3919678 gas * 0.002385406 gwei)
+
+✅ Sequence #1 on sepolia | Total Paid: 0.000026596515955486 ETH (11149681 gas * avg 0.002385406 gwei)
+                                                                                                                                                                                                                            
+
+==========================
